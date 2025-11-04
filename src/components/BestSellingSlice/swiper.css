@@ -1,0 +1,21 @@
+.bestSellingSwiper .swiper-button-next,
+.bestSellingSwiper .swiper-button-prev {
+  width: 24px;
+  height: 24px;
+  background: white;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.bestSellingSwiper .swiper-button-next::after,
+.bestSellingSwiper .swiper-button-prev::after {
+  font-size: 10px;
+  font-weight: bold;
+}
+.swiper-slide {
+  background-color: transparent;
+}
+.header {
+  direction: rtl;
+  padding: 5px;
+}

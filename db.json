@@ -1,0 +1,239 @@
+{
+  "slider": [
+    {
+      "id": 1,
+      "img": "src/asset/slider/banner-dastresi-2-min.jpg",
+      "alt": "img"
+    },
+    {
+      "id": 2,
+      "img": "src/asset/slider/banner-dastresi-1 1.jpg",
+      "alt": "img"
+    },
+    {
+      "id": 3,
+      "img": "src/asset/slider/banner-dastresi-4-min.jpg",
+      "alt": "img"
+    }
+  ],
+  "dailyDiscount": [
+    {
+      "id": 1,
+      "img": "src/asset/dailyDiscount/ANKER-2697-11.jpg",
+      "caption": "شارژر دیواری 140 واتی گان با کابل دوسر تایپ سی 1.5 متری انکر مدل Anker A2697",
+      "lastPrice": "6,900,000",
+      "price_discount": "5,500,000 "
+    },
+    {
+      "id": 2,
+      "img": "src/asset/dailyDiscount/anker-a3878-11.jpg",
+      "caption": " پاوربانک 5000 میلی آمپر با سوکت تایپ سی به همراه کابل متصل تایپ سی FreeKit مک دودو مدل Mcdodo MC-776                        ",
+      "lastPrice": "1,690,000",
+      "price_discount": " 1,690,000"
+    },
+    {
+      "id": 3,
+      "img": "src/asset/dailyDiscount/ANKER1695-22.jpg",
+      "caption": "هندزفری بلوتوثی ورزشی SoundCore V40i انکر مدل Anker A3878",
+      "lastPrice": "6,250,000",
+      "price_discount": "5,890,000"
+    },
+    {
+      "id": 4,
+      "img": "src/asset/dailyDiscount/MCDODO-780-11.jpg",
+      "caption": "پاوربانک 25000 میلی آمپری 165 واتی انکر مدل Anker A1695",
+      "lastPrice": "8,300,000",
+      "price_discount": "6,800,000"
+    },
+    {
+      "id": 5,
+      "img": "src/asset/dailyDiscount/PowerologyPHDMRABK-1.jpg",
+      "caption": " فرستنده HDMI بی سیم پاورولوژی مدل Powerlogy Phdmrabk",
+      "lastPrice": "5,197,000",
+      "price_discount": "4,997,000"
+    }
+  ],
+  "SelectedCategories": [
+    {
+      "id": 1,
+      "img": "src/asset/selectedCategories/cable.png",
+      "alt": "alt"
+    },
+    {
+      "id": 2,
+      "img": "src/asset/selectedCategories/battery.png",
+      "alt": "alt"
+    },
+    {
+      "id": 3,
+      "img": "src/asset/selectedCategories/cable.png",
+      "alt": "alt"
+    },
+    {
+      "id": 4,
+      "img": "src/asset/selectedCategories/gaming.png",
+      "alt": "alt"
+    },
+    {
+      "id": 5,
+      "img": "src/asset/selectedCategories/handsfree.png",
+      "alt": "alt"
+    },
+    {
+      "id": 6,
+      "img": "src/asset/selectedCategories/Holder Negahdarande.png",
+      "alt": "alt"
+    },
+    {
+      "id": 7,
+      "img": "src/asset/selectedCategories/mobadel o rabet.png",
+      "alt": "alt"
+    },
+    {
+      "id": 8,
+      "img": "src/asset/selectedCategories/powerbank.png",
+      "alt": "alt"
+    }
+  ],
+  "whyChoose": [
+    {
+      "id": 1,
+      "img": "src/asset/whyChoose/icon1.png",
+      "alt": "img",
+      "name": "مشاوره تخصصی برای خرید محصول",
+      "caption": "برای خرید هر محصول با تیم دسترسی در ارتباط باشید تا بهترین انتخاب رو انجام دهید."
+    },
+    {
+      "id": 2,
+      "img": "src/asset/whyChoose/icon2.png",
+      "alt": "img",
+      "name": "قیمت مناسب با بالاترین کیفیت",
+      "caption": "گروه دسترسی در تلاش است که کالای با کیفیت را با مناسب‌ترین قیمت به دست شما برساند."
+    },
+    {
+      "id": 3,
+      "img": "src/asset/whyChoose/icon3.png",
+      "alt": "img",
+      "name": "ارسال سریع",
+      "caption": "ارسال از طریق تیپاکس، پست پیشتاز و پیک موتوری (ویژه تهران) صورت می گیرد."
+    },
+    {
+      "id": 4,
+      "img": "src/asset/whyChoose/icon4.png",
+      "alt": "img",
+      "name": "امکان خرید حضوری",
+      "caption": "مشتری گرامی جهت خرید حضوری می‌توانید به آدرس مندرج در پایین سایت مراجعه نمایید."
+    }
+  ],
+  "bestSelling": [
+    {
+      "id": 1,
+      "img": "src/asset/bestSelling/0088-1.png",
+      "alt": "alt",
+      "name": "هندزفری بلوتوث دو گوش",
+      "caption": "هندزفری بلوتوثی ورزشی القایی پاورو...",
+      "price": "2,800,000"
+    },
+    {
+      "id": 2,
+      "img": "src/asset/bestSelling/8363ANKER-11.png",
+      "alt": "alt",
+      "name": "انواع گجت های جذاب",
+      "caption": "هاب تایپ سی 6 کاره انکر مدل Anker ...                                    ",
+      "price": "2,500,000"
+    },
+    {
+      "id": 3,
+      "img": "src/asset/bestSelling/ANKER3958-22.png",
+      "alt": "alt",
+      "name": "هندزفری بلوتوث دو گوش",
+      "caption": "هاب تایپ سی 6 کاره انکر مدل Anker ...",
+      "price": "1,980,000 "
+    },
+    {
+      "id": 4,
+      "img": "src/asset/bestSelling/battrey-xiaomi-11.png",
+      "alt": "alt",
+      "name": "باتری آلکالاین",
+      "caption": "باتری قلمی 10تایی شیائومی مدل Xiao...",
+      "price": "269,000"
+    },
+    {
+      "id": 5,
+      "img": "src/asset/bestSelling/HADRON-25W-22.png",
+      "alt": "alt",
+      "name": "شارژر دیواری",
+      "caption": " شارژر دیواری 25 وات هادرون مدل Had...",
+      "price": "720,000"
+    },
+    {
+      "id": 6,
+      "img": "src/asset/bestSelling/JUMP-GREEN-11.png",
+      "alt": "alt",
+      "name": "انواع گجت های جذاب",
+      "caption": "جامپ استاتر و پمپ باد گرین مدل Gre...",
+      "price": "8,400,000"
+    },
+    {
+      "id": 7,
+      "img": "src/asset/bestSelling/MCDODO-4100-11.png",
+      "alt": "alt",
+      "name": "شارژر دیواری",
+      "caption": "شارژر دیواری 67 واتی گان با کابل ت...",
+      "price": "1,997,000"
+    },
+    {
+      "id": 8,
+      "img": "src/asset/bestSelling/POMP-GREEN-11.png",
+      "alt": "alt",
+      "name": "انواع گجت های جذاب",
+      "caption": "پمپ باد گرین INFLATOR مدل Green Li...",
+      "price": "2,170,000"
+    },
+    {
+      "id": 9,
+      "img": "src/asset/bestSelling/Untitled-1.png",
+      "alt": "alt",
+      "name": "شارژر دیواری",
+      "caption": "شارژر دیواری گان 100 واتی الدینیو ...",
+      "price": "2,280,000"
+    }
+  ],
+  "papular": [
+    {
+      "id": 1,
+      "img": "src/asset/papular/inoben.png",
+      "alt": "img"
+    },
+    {
+      "id": 2,
+      "img": "src/asset/papular/logo-1.png",
+      "alt": "img"
+    },
+    {
+      "id": 3,
+      "img": "src/asset/papular/logo.png",
+      "alt": "img"
+    },
+    {
+      "id": 4,
+      "img": "src/asset/papular/logp.png",
+      "alt": "img"
+    },
+    {
+      "id": 5,
+      "img": "src/asset/papular/mcdodo.png",
+      "alt": "img"
+    },
+    {
+      "id": 6,
+      "img": "src/asset/papular/Untitled-1.png",
+      "alt": "img"
+    },
+    {
+      "id": 7,
+      "img": "src/asset/papular/Untitled-159.png",
+      "alt": "img"
+    }
+  ]
+}
